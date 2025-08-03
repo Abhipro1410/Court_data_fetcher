@@ -1,0 +1,11 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Captcha images
+server/scraper/captcha.png
+
+# System files
+.DS_Store
